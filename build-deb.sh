@@ -34,4 +34,4 @@ CONTROL
 
 chmod -R u+rwX,go+rX,go-w "$PKG"
 mkdir -p "$SRC/dist"
-dpkg-deb --root-owner-group --build "$PKG" "$SRC/dist/solitaire-linux_${VERSION}_all.deb"
+dpkg-deb -Zxz --root-owner-group --build "$PKG" "$SRC/dist/solitaire-linux_${VERSION}_all.deb"
